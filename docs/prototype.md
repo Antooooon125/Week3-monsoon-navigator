@@ -291,3 +291,33 @@ KVIS #52 (upstream #18). A closed `<details>`, "Show ITCZ · real atmosphere, si
   - the Thailand box keeps only what the Moron et al. abstract supports ("on average, significant rain begins one to four weeks before the winds settle"). The body claims, out of step in some years and the Gulf side wettest October–December, are dropped because §3.1 and §4.1 could not be read;
   - the NWS physics is phrased generally, and the southwesterlies are attributed to the Arabian Sea and the Indian Ocean, as Penn State has them.
 - **Layout.** The two maps sit side by side from 1100 px and stack below that. Fixed near-achromatic colours on the planner's ground, in both reading themes. Nothing moves.
+
+### Turning points and measures (2026-11-25)
+
+Display only, on the audit page. Both sections are hidden until the campaign ends, never printed, and ignored by the PDF export (`data-html2canvas-ignore`), so the printed audit and the export are unchanged.
+
+- **Measures**, after the net-profit row:
+  - lowest cash (after any recorded action);
+  - final hull and final crew health;
+  - hull repairs and their cost;
+  - voyages turned back;
+  - months waited;
+  - mutinies.
+
+  Two things the game does not track are named as untracked, not estimated: debt over time, and freight delivered (the tonnage counts cargo loaded at each departure; see defect D03).
+- **Turning points**, before the replay. Each opens its step in the replay and marks its own row of the dated log:
+  - lowest cash and when;
+  - the largest single sale, with its share of the net gain (or the net loss);
+  - every storm (hull before and after) and pirate hit (what was taken, or the tribute);
+  - every mutiny and its settlement;
+  - the longest transition-month crossing;
+  - the step where crew health first fell below the mutiny threshold.
+- **Sources.** Everything comes from the replay's record and engine state, never the log:
+  - the trade wrapper now keeps the cash after each trade;
+  - the voyage record keeps crew health and the engine's mutiny counter;
+  - repairs are recorded around `repairHull`, like trades;
+  - the pirates' loss comes from the cargo, or from the tribute the engine charges from the cash held at the piracy draw (the draws are watched with the cash at each). The marker's note still quotes the engine's own outcome words, as before.
+- **Wording.** Neutral: what happened and what it cost, never a judgement of a choice.
+- **Replay log.** Grouped rows' summaries now start with the same date tag as their raw lines ("[M2 • Feb] Bought 15× …"). Collapsed lists (each group's raw lines and "All steps (text)") keep their items in a `<template>` and fill the list only while open, so copying a closed list no longer pastes empty numbered items.
+- **Walkthrough link.** "New here? Interactive walkthrough" on the setup screen's intro, to the published guide (`https://azuromalachite.github.io/kvis-econ-games-2026/guides/03/`, absolute because packaging allows no relative references). It opens in a new tab with `rel="noopener"`, so a campaign in progress is never left; the `beforeunload` guard is off on the setup screen anyway.
+- **ITCZ, from #61's confirmation.** The equator stroke is 4 units at 400 px and below. The KVIS test rejects a band drawn in CSS: gradients, translucent colours, pseudo-elements other than the marker's tick, and backgrounds other than the panel's own.

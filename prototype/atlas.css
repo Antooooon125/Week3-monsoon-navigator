@@ -666,5 +666,21 @@ body[data-paused=true] .wind-stream-fast,body[data-paused=true] .wind-stream-slo
   .atlas-itcz-sources code{font-family:var(--f-mono)}
 }
 @media screen and (min-width:1100px){.atlas-itcz-grid{grid-template-columns:1fr 1fr}}
-@media screen and (max-width:400px){.atlas-itcz-note{font-size:52px;stroke-width:10px}.atlas-itcz-meridians line{stroke-width:5}.atlas-itcz-equator{stroke-width:3}}
+@media screen and (max-width:400px){.atlas-itcz-note{font-size:52px;stroke-width:10px}.atlas-itcz-meridians line{stroke-width:5}.atlas-itcz-equator{stroke-width:4}}
 @media screen and (max-width:767px){.atlas-itcz{padding:0 12px}.atlas-itcz-frame{margin-inline:-12px;border-radius:0;border-inline:0}.atlas-itcz-frame>.atlas-itcz-strip{padding-inline:12px}.atlas-itcz-grid{padding:10px 0}.atlas-itcz-figure figcaption{padding-inline:12px}.atlas-itcz-plot{margin-right:12px}}
+@media screen{
+  /* Walkthrough link (2026-11-25): a plain link on the setup screen, opening the guide in a new tab. */
+  .atlas-intro .atlas-walkthrough{margin-top:12px;font-size:.9375rem}
+  .atlas-walkthrough a{display:inline-flex;align-items:center;min-height:var(--atlas-control-size,44px);color:var(--accent);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+  .atlas-walkthrough span{color:var(--muted);font-size:.8125rem}
+  /* Turning points and measures (2026-11-25): screen only. */
+  .atlas-measures,.atlas-turning{margin:16px 0;padding:14px 16px;border:1px solid var(--line);border-radius:var(--atlas-radius,6px);background:var(--surface);color:var(--ink)}
+  .atlas-measures h3,.atlas-turning h3{font-family:var(--f-display);font-size:1rem;margin:0 0 6px}
+  .atlas-measures-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:8px 16px;margin:0 0 8px}
+  .atlas-measures-list div{min-width:0}.atlas-measures-list dt{font-size:.75rem;color:var(--muted);font-family:var(--f-mono)}
+  .atlas-measures-list dd{margin:0;font-family:var(--f-mono);font-variant-numeric:tabular-nums;font-weight:700}
+  .atlas-measures .atlas-chart-note,.atlas-turning .atlas-chart-note{color:var(--muted);font-size:.8125rem;margin:4px 0 8px;max-width:72ch}
+  .atlas-turning-list{margin:0;padding-left:1.4em;font-size:.9375rem;line-height:1.5}.atlas-turning-list li+li{margin-top:8px}
+  .atlas-turning-go{min-height:var(--atlas-control-size,44px);margin-top:2px;padding:4px 10px;border:1px solid var(--line);border-radius:4px;background:transparent;color:var(--ink);font:inherit;font-size:.8125rem;cursor:pointer}
+}
+@media print{#atlas-measures,#atlas-turning{display:none!important}}
