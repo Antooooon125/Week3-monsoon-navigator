@@ -1185,7 +1185,7 @@
       `<div data-measure="lowest-cash" data-value="${low.cash}"><dt>Lowest cash</dt><dd>${low.cash.toLocaleString()} D</dd></div>`+
       `<div data-measure="final-hull" data-value="${state.hull}"><dt>Final hull</dt><dd>${state.hull}%</dd></div>`+
       `<div data-measure="final-crew" data-value="${state.crewHealth}"><dt>Final crew health</dt><dd>${state.crewHealth}%</dd></div>`+
-      `<div data-measure="repairs" data-value="${repairs.length}" data-cost="${repairs.reduce((a,r)=>a+r.cost,0)}"><dt>Hull repairs</dt><dd>${repairs.length}${repairs.length?`, ${repairs.reduce((a,r)=>a+r.cost,0).toLocaleString()} D`:''}</dd></div>`+
+      `<div data-measure="repairs" data-value="${repairs.length}" data-cost="${repairs.reduce((a,r)=>a+r.cost,0)}"><dt>Hull repairs</dt><dd>${repairs.length}${repairs.length?` (${repairs.reduce((a,r)=>a+r.cost,0).toLocaleString()} D)`:''}</dd></div>`+
       `<div data-measure="turn-backs" data-value="${turned}"><dt>Turned back</dt><dd>${turned}</dd></div>`+
       `<div data-measure="months-waited" data-value="${state.stats.layoverMonths}"><dt>Months waited</dt><dd>${state.stats.layoverMonths}</dd></div>`+
       `<div data-measure="mutinies" data-value="${state.mutinies}"><dt>Mutinies</dt><dd>${state.mutinies}</dd></div></dl>`+

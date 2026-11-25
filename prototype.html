@@ -1261,7 +1261,7 @@ body[data-paused=true] .wind-stream-fast,body[data-paused=true] .wind-stream-slo
   .atlas-measures-list dd{margin:0;font-family:var(--f-mono);font-variant-numeric:tabular-nums;font-weight:700}
   .atlas-measures .atlas-chart-note,.atlas-turning .atlas-chart-note{color:var(--muted);font-size:.8125rem;margin:4px 0 8px;max-width:72ch}
   .atlas-turning-list{margin:0;padding-left:1.4em;font-size:.9375rem;line-height:1.5}.atlas-turning-list li+li{margin-top:8px}
-  .atlas-turning-go{min-height:var(--atlas-control-size,44px);margin-top:2px;padding:4px 10px;border:1px solid var(--line);border-radius:4px;background:transparent;color:var(--ink);font:inherit;font-size:.8125rem;cursor:pointer}
+  .atlas-turning-go{display:flex;align-items:center;width:max-content;max-width:100%;min-height:var(--atlas-control-size,44px);margin-top:4px;padding:4px 10px;border:1px solid var(--line);border-radius:4px;background:transparent;color:var(--ink);font:inherit;font-size:.8125rem;cursor:pointer}
 }
 @media print{#atlas-measures,#atlas-turning{display:none!important}}
 </style>
@@ -4562,7 +4562,7 @@ body[data-paused=true] .wind-stream-fast,body[data-paused=true] .wind-stream-slo
       `<div data-measure="lowest-cash" data-value="${low.cash}"><dt>Lowest cash</dt><dd>${low.cash.toLocaleString()} D</dd></div>`+
       `<div data-measure="final-hull" data-value="${state.hull}"><dt>Final hull</dt><dd>${state.hull}%</dd></div>`+
       `<div data-measure="final-crew" data-value="${state.crewHealth}"><dt>Final crew health</dt><dd>${state.crewHealth}%</dd></div>`+
-      `<div data-measure="repairs" data-value="${repairs.length}" data-cost="${repairs.reduce((a,r)=>a+r.cost,0)}"><dt>Hull repairs</dt><dd>${repairs.length}${repairs.length?`, ${repairs.reduce((a,r)=>a+r.cost,0).toLocaleString()} D`:''}</dd></div>`+
+      `<div data-measure="repairs" data-value="${repairs.length}" data-cost="${repairs.reduce((a,r)=>a+r.cost,0)}"><dt>Hull repairs</dt><dd>${repairs.length}${repairs.length?` (${repairs.reduce((a,r)=>a+r.cost,0).toLocaleString()} D)`:''}</dd></div>`+
       `<div data-measure="turn-backs" data-value="${turned}"><dt>Turned back</dt><dd>${turned}</dd></div>`+
       `<div data-measure="months-waited" data-value="${state.stats.layoverMonths}"><dt>Months waited</dt><dd>${state.stats.layoverMonths}</dd></div>`+
       `<div data-measure="mutinies" data-value="${state.mutinies}"><dt>Mutinies</dt><dd>${state.mutinies}</dd></div></dl>`+
