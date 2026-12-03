@@ -321,3 +321,9 @@ Display only, on the audit page. Both sections are hidden until the campaign end
 - **Replay log.** Grouped rows' summaries now start with the same date tag as their raw lines ("[M2 • Feb] Bought 15× …"). Collapsed lists (each group's raw lines and "All steps (text)") keep their items in a `<template>` and fill the list only while open, so copying a closed list no longer pastes empty numbered items.
 - **Walkthrough link.** "New here? Interactive walkthrough" on the setup screen's intro, to the published guide (`https://azuromalachite.github.io/kvis-econ-games-2026/guides/03/`, absolute because packaging allows no relative references). It opens in a new tab with `rel="noopener"`, so a campaign in progress is never left; the `beforeunload` guard is off on the setup screen anyway.
 - **ITCZ, from #61's confirmation.** The equator stroke is 4 units at 400 px and below. The KVIS test rejects a band drawn in CSS: gradients, translucent colours, pseudo-elements other than the marker's tick, and backgrounds other than the panel's own.
+
+After the independent review of KVIS #66:
+
+- **Pirate losses on the final voyage.** The engine takes exactly one crate of cloves (if any are aboard), else one lot of ivory, else the tribute. The turning point now reads that from the cargo before the voyage. Before, it compared the cargo before and after. When the voyage ended the campaign, the liquidation had already sold the rest, so the turning point showed "4 crates" for one.
+- **Largest sale.** It is compared with the net gain by its margin (revenue less quantity × the engine's average cost, the "Net margin" the engine logs), not its revenue. A margin larger than the whole net gain is said plainly, as is a sale below cost.
+- **Lowest cash** also sees hiring a specialist and repaying the loan, recorded around `hireSpecialist` and `repayDebt` like trades and repairs.
