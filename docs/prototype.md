@@ -325,5 +325,5 @@ Display only, on the audit page. Both sections are hidden until the campaign end
 After the independent review of KVIS #66:
 
 - **Pirate losses on the final voyage.** The engine takes exactly one crate of cloves (if any are aboard), else one lot of ivory, else the tribute. The turning point now reads that from the cargo before the voyage. Before, it compared the cargo before and after. When the voyage ended the campaign, the liquidation had already sold the rest, so the turning point showed "4 crates" for one.
-- **Largest sale.** It is compared with the net gain by its margin (revenue less quantity × the engine's average cost, the "Net margin" the engine logs), not its revenue. A margin larger than the whole net gain is said plainly, as is a sale below cost.
+- **Largest sale.** It is compared with the net gain by its margin (revenue less quantity × the engine's average cost, the "Net margin" the engine logs), not its revenue. A margin larger than the whole net gain is said plainly, as is a sale below cost and a campaign that breaks even exactly.
 - **Lowest cash** also sees hiring a specialist and repaying the loan, recorded around `hireSpecialist` and `repayDebt` like trades and repairs.
